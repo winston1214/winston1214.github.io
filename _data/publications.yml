@@ -1,3 +1,12 @@
+- title: "Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization"
+  authors: Yoonhyeok Choi*, Youngmin Kim*, Donghyun Kim, Junhyeok Kim, Seong Jae Hwang
+  url: https://arxiv.org/abs/2612.01596
+  journal: "Under Review"
+  image: katok.jpg
+  video: katok.mp4
+  project: https://choiyh592.github.io/KATok/
+  summary: <strong>TLDR;</strong> We propose <strong>KATok</strong> (Kinematic Arc-Length Tokenizer), which decouples motion content from temporal pacing via arc-length reparametrization into separate content and pacing tokens, enabling speed-consistent motion representations and controllable pacing in text-to-motion generation.
+
 - title: "BLANC: Adaptive Temporal Scheduling for Sign Language Production"
   authors: Youngmin Kim, Seoyeong Hwang, Sujung Hong, Seong Jae Hwang
   url: https://arxiv.org/abs/2610.24109
