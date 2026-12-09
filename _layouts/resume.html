@@ -147,7 +147,10 @@
           <div class="pub-grid">
             {% for publication in site.data.publications %}
             {% assign first_author = publication.authors | split: ', ' | first %}
-            <div class="pub-card" data-first="{% if first_author contains 'Youngmin Kim' %}true{% else %}false{% endif %}" itemscope itemtype="http://schema.org/ScholarlyArticle">
+            {% assign is_first = false %}
+            {% if first_author contains 'Youngmin Kim' %}{% assign is_first = true %}{% endif %}
+            {% if first_author contains '*' and publication.authors contains 'Youngmin Kim*' %}{% assign is_first = true %}{% endif %}
+            <div class="pub-card" data-first="{{ is_first }}" itemscope itemtype="http://schema.org/ScholarlyArticle">
               {% if publication.video %}
               <video class="pub-card-img" src="images/publications/{{ publication.video }}"{% if publication.image %} poster="images/publications/{{ publication.image }}"{% endif %} autoplay muted loop playsinline preload="metadata" aria-label="Teaser video of {{ publication.title }}"></video>
               {% elsif publication.image %}
