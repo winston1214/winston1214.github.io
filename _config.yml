@@ -1,6 +1,6 @@
 # Site settings
 title: "Youngmin Kim"
-description: "A resume template for Jekyll and GitHub Pages sites."
+description: "Youngmin Kim — AI researcher at Yonsei University (MICV Lab). Research on video understanding, nonverbal expression, and sign language."
 
 
 
@@ -22,10 +22,10 @@ resume_title:                   ""
 resume_contact_email:           "winston1214@yonsei.ac.kr"
 
 # the next two items are used for schema itemprops in _layouts/resume.html
-resume_contact_telephone:       "555-7334"
-resume_contact_address:         "742 Evergreen Terrace, Springfield"
+resume_contact_telephone:       ""
+resume_contact_address:         "Seoul, South Korea"
 
-resume_header_contact_info:     "742 Evergreen Terrace, Springfield • 555-7334 • lisasimpson@youremailaddress.com"
+resume_header_contact_info:     ""
 display_header_contact_info:    "false"
 
 
