@@ -73,6 +73,7 @@ body.theme-default a:hover { color: var(--accent-hover); }
   height: 180px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center top;
   border: 3px solid var(--border-color);
   margin: 0 auto 16px;
   display: block;
