@@ -102,9 +102,7 @@
             Previously, during my Master's course, I was advised by <a href="#">Prof. Youngjae Yu</a>.
           </p>
           <p class="about-text">
-            My research centers on how AI can understand <strong>videos</strong> and connect that understanding to
-            <strong>human perception and communication</strong>, with a particular focus on
-            <strong>nonverbal expression</strong> and <strong>sign language</strong>.
+            <strong>How can AI learn to interpret human expression and respond in ways that reflect its meaning?</strong> I’ve explored this question by examining how people convey meaning through <strong>sign language and nonverbal cues</strong> and how <strong>VideoLLMs</strong> interpret events as they unfold in video. I’m now interested in <strong>human–robot interaction and collaboration (HRI &amp; HRC)</strong>, where communication is not just about understanding each other, but about acting together.
           </p>
           <div class="about-contact">
             <span><i class="fas fa-map-marker-alt"></i> Seoul, South Korea</span>
@@ -123,14 +121,31 @@
             <h2>Latest News</h2>
             <div class="line"></div>
           </div>
-          <ul class="news-list">
-            {% for item in site.data.news %}
+          {% assign recent_news = '' %}
+          {% assign archived_news = '' %}
+          {% for item in site.data.news %}
+            {% assign year = item.date | strip | split: ' ' | last %}
+            {% capture news_row %}
             <li class="news-row">
               <div class="news-date">{{ item.date }}</div>
               <div class="news-text">{{ item.content | markdownify | remove: '<p>' | remove: '</p>' }}</div>
             </li>
-            {% endfor %}
-          </ul>
+            {% endcapture %}
+            {% if year == '2025' %}
+              {% assign archived_news = archived_news | append: news_row %}
+            {% else %}
+              {% assign recent_news = recent_news | append: news_row %}
+            {% endif %}
+          {% endfor %}
+          {% if recent_news != '' %}
+          <ul class="news-list">{{ recent_news }}</ul>
+          {% endif %}
+          {% if archived_news != '' %}
+          <details class="news-archive">
+            <summary><span class="news-archive-more">SEE MORE</span><span class="news-archive-less">SEE LESS</span></summary>
+            <ul class="news-list">{{ archived_news }}</ul>
+          </details>
+          {% endif %}
         </section>
         {% endif %}
 

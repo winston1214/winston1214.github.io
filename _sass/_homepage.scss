@@ -73,7 +73,7 @@ body.theme-default a:hover { color: var(--accent-hover); }
   height: 180px;
   border-radius: 50%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 20%;
   border: 3px solid var(--border-color);
   margin: 0 auto 16px;
   display: block;
@@ -246,6 +246,22 @@ body.theme-default .btn-outline:hover { border-color: var(--accent); color: var(
 
 // ---- news -----------------------------------------------------------------
 .news-list { margin: 0; padding: 0; list-style: none; }
+.news-archive { margin-top: 12px; }
+.news-archive > summary {
+  width: fit-content;
+  padding: 6px 0;
+  color: var(--accent);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .05em;
+  cursor: pointer;
+}
+.news-archive > summary:hover { color: var(--accent-hover); }
+.news-archive > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.news-archive > .news-list { margin-top: 6px; }
+.news-archive-less,
+.news-archive[open] .news-archive-more { display: none; }
+.news-archive[open] .news-archive-less { display: inline; }
 .news-row {
   display: grid;
   grid-template-columns: 100px 1fr;
