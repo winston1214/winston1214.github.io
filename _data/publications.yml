@@ -1,16 +1,15 @@
 - title: "Starve the MLP, Feed the Attention: Resolving Vision-Knowledge Conflicts in VideoLLMs"
   authors: Chanyong Yoon, Youngmin Kim, Seong Jae Hwang
-  url: https://arxiv.org/abs/xxxx.xxxx
+  url: https://arxiv.org/abs/2612.46193
   journal: "ICLR 2027"
-  coming_soon: true
+  project: https://cold-dragon.github.io/vertex/
   image: vertex.png
   summary: <strong>TLDR;</strong> We introduce <strong>VERTEX</strong>, a training-free framework that resolves vision-knowledge conflicts in VideoLLMs by suppressing textual priors in MLPs and reinforcing visual evidence in Attention.
 
 - title: "ViT Attention Weight as a Hierarchical Tree"
   authors: Junhyeok Kim, Minseo Kim, Seil Kang, Youngmin Kim, Seong Jae Hwang
-  url: https://arxiv.org/abs/xxxx.xxxx
+  url: https://arxiv.org/abs/2612.46668
   journal: "ICLR 2027"
-  coming_soon: true
   image: attention_weight.png
   summary: <strong>TLDR;</strong> We propose a <strong>QK-tree</strong> framework that decomposes ViT attention into semantically meaningful query-key pair clusters, enabling interpretable analysis and training-free object localization across diverse ViT backbones.
 
